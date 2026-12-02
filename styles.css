@@ -324,3 +324,59 @@ footer .container {
         white-space: nowrap;
     }
 }
+
+
+/* =========================================
+   CABEÇALHO - AJUSTE EXCLUSIVO
+========================================= */
+
+.header {
+    width: 100%;
+    background: linear-gradient(
+        rgb(0, 115, 140),
+        rgb(34, 184, 197)
+    );
+    color: #fff;
+    text-align: center;
+    padding: 28px 12px 32px;
+}
+
+.header-inner {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.header h1 {
+    font-size: 38px;
+    font-weight: 500;
+    margin: 0 0 6px;
+    letter-spacing: -0.3px;
+}
+
+.header p {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+    opacity: 0.95;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 480px) {
+
+    .header {
+        padding: 22px 8px 26px;
+    }
+
+    .header h1 {
+        font-size: clamp(16px, 5.1vw, 20px);
+        white-space: nowrap;
+        letter-spacing: -0.5px;
+    }
+
+    .header p {
+        font-size: clamp(11px, 3.6vw, 14px);
+        white-space: nowrap;
+    }
+
+}
