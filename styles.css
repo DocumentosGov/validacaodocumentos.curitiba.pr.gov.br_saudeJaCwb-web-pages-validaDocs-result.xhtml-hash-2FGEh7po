@@ -308,3 +308,19 @@ footer .container {
         font-size: 14px;
     }
 }
+
+/* =========================================
+   AJUSTE EXCLUSIVO DO CABEÇALHO NO CELULAR
+========================================= */
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 20px;
+        white-space: nowrap;
+        letter-spacing: -0.5px;
+    }
+
+    .header p {
+        font-size: 14px;
+        white-space: nowrap;
+    }
+}
