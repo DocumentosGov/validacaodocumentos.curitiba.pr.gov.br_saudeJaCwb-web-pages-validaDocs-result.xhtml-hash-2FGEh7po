@@ -139,7 +139,7 @@ h2 {
 .table td {
     padding: 10px 14px;
     border: 1px solid #dee2e6;
-    font-size: 14px;
+    font-size: 16px;
     color: #444;
     white-space: nowrap;
 }
@@ -306,9 +306,5 @@ footer .container {
     .btn-voltar {
         padding: 7px 18px;
         font-size: 14px;
-    }
-
-    .table td {
-        font-size: 12px;
     }
 }
