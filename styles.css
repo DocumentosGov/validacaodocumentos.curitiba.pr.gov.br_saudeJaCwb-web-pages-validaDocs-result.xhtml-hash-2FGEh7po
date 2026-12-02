@@ -16,6 +16,8 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 /* =========================================
@@ -304,5 +306,9 @@ footer .container {
     .btn-voltar {
         padding: 7px 18px;
         font-size: 14px;
+    }
+
+    .table td {
+        font-size: 12px;
     }
 }
