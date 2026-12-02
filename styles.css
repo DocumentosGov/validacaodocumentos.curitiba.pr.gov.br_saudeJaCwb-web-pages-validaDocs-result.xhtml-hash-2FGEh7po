@@ -295,75 +295,6 @@ footer .container {
 }
 
 @media (max-width: 480px) {
-    .header h1 {
-        font-size: 24px;
-    }
-
-    .box-info {
-        padding: 16px;
-    }
-
-    .btn-voltar {
-        padding: 7px 18px;
-        font-size: 14px;
-    }
-}
-
-/* =========================================
-   AJUSTE EXCLUSIVO DO CABEÇALHO NO CELULAR
-========================================= */
-@media (max-width: 480px) {
-    .header h1 {
-        font-size: 20px;
-        white-space: nowrap;
-        letter-spacing: -0.5px;
-    }
-
-    .header p {
-        font-size: 14px;
-        white-space: nowrap;
-    }
-}
-
-
-/* =========================================
-   CABEÇALHO - AJUSTE EXCLUSIVO
-========================================= */
-
-.header {
-    width: 100%;
-    background: linear-gradient(
-        rgb(0, 115, 140),
-        rgb(34, 184, 197)
-    );
-    color: #fff;
-    text-align: center;
-    padding: 28px 12px 32px;
-}
-
-.header-inner {
-    width: 100%;
-    max-width: 1140px;
-    margin: 0 auto;
-}
-
-.header h1 {
-    font-size: 38px;
-    font-weight: 500;
-    margin: 0 0 6px;
-    letter-spacing: -0.3px;
-}
-
-.header p {
-    font-size: 16px;
-    font-weight: 400;
-    margin: 0;
-    opacity: 0.95;
-}
-
-/* Ajuste para celulares */
-@media (max-width: 480px) {
-
     .header {
         padding: 22px 8px 26px;
     }
@@ -379,4 +310,12 @@ footer .container {
         white-space: nowrap;
     }
 
+    .box-info {
+        padding: 16px;
+    }
+
+    .btn-voltar {
+        padding: 7px 18px;
+        font-size: 14px;
+    }
 }
