@@ -16,8 +16,6 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    -webkit-text-size-adjust: 100%;
-    text-size-adjust: 100%;
 }
 
 /* =========================================
@@ -125,7 +123,6 @@ h2 {
 .table-responsive {
     width: 100%;
     overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
 }
 
 .table {
@@ -133,15 +130,13 @@ h2 {
     border-collapse: collapse;
     background: #fff;
     border: 1px solid #dee2e6;
-    white-space: nowrap;
 }
 
 .table td {
-    padding: 10px 14px;
+    padding: 12px 16px;
     border: 1px solid #dee2e6;
-    font-size: 16px;
+    font-size: 15px;
     color: #444;
-    white-space: nowrap;
 }
 
 /* estilo listrado semelhante ao original */
@@ -164,9 +159,9 @@ h2 {
     display: inline-block;
     background-color: #2eb8c5;
     color: #fff;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 500;
-    padding: 7px 18px;
+    padding: 8px 22px;
     border: 1px solid #fff;
     border-radius: 4px;
     text-decoration: none;
@@ -304,23 +299,7 @@ footer .container {
     }
 
     .btn-voltar {
-        padding: 7px 18px;
-        font-size: 14px;
-    }
-}
-
-/* =========================================
-   AJUSTE EXCLUSIVO DO CABEÇALHO NO CELULAR
-========================================= */
-@media (max-width: 480px) {
-    .header h1 {
-        font-size: 20px;
-        white-space: nowrap;
-        letter-spacing: -0.5px;
-    }
-
-    .header p {
-        font-size: 14px;
-        white-space: nowrap;
+        width: 100%;
+        padding: 12px;
     }
 }
