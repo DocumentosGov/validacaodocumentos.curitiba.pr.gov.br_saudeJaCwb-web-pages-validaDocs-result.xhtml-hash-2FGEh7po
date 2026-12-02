@@ -3,106 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Validação Documentos Digitais - Secretaria Municipal da Saúde de Curitiba</title>
+    <title>Validação Documentos Digitais</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Header -->
     <header class="header">
-        <div class="container">
-            <h1 class="header-title">Validação Documentos Digitais</h1>
-            <p class="header-subtitle">Secretaria Municipal da Saúde de Curitiba</p>
+        <div class="header-inner">
+            <h1>Validação Documentos Digitais</h1>
+            <p>Secretaria Municipal da Saúde de Curitiba</p>
         </div>
     </header>
 
     <!-- Main Content -->
-    <main class="main-content">
+    <main class="main">
         <div class="container">
-            <!-- User and Document Section -->
-            <div class="info-grid">
-                <!-- User Section -->
-                <section class="card">
-                    <h2 class="section-title">Usuário</h2>
-                    <div class="card-content">
-                        <div class="info-row">
-                            <span class="label">Nome:</span>
-                            <span class="value">LUIZ ***********LVA</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="label">Nascimento:</span>
-                            <span class="value">**/**/1999</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="label">Mãe:</span>
-                            <span class="value">PATRICIA ***********SOS</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="label">CPF:</span>
-                            <span class="value">10*.***.***-14</span>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Document Section -->
-                <section class="card">
-                    <h2 class="section-title">Documento</h2>
-                    <div class="card-content">
-                        <div class="document-type">
-                            <span class="doc-name">Atestado Médico</span>
-                        </div>
-                        <div class="info-row">
-                            <span class="label">Gerado em:</span>
-                            <span class="value">28/11/2026 14:09</span>
-                        </div>
-                    </div>
-                </section>
-            </div>
-
-            <!-- Details Section -->
-            <section class="details-section">
-                <h2 class="section-title">Detalhes</h2>
-                <div class="details-card">
-                    <div class="detail-item">
-                        <span class="detail-label">Qtde. dias do atestado:</span>
-                        <span class="detail-value">1</span>
-                    </div>
-                    <div class="detail-item">
-                        <span class="detail-label">Profissional:</span>
-                        <span class="detail-value">LUIZ GUILHERME GONCALVES DE ALMEIDA TORRES - CRM 53401/PR</span>
+            <div class="row">
+                <!-- Usuário -->
+                <div class="col">
+                    <h2>Usuário</h2>
+                    <div class="box-info">
+                        <p><b>Nome: </b>LUIZ ***********LVA</p>
+                        <p><b>Nascimento: </b>**/**/1999</p>
+                        <p><b>Mãe: </b>PATRICIA ***********SOS</p>
+                        <p><b>CPF: </b>10*.***.***-14</p>
                     </div>
                 </div>
-            </section>
 
-            <!-- Back Button -->
-            <div class="button-container">
-                <button class="btn-back" onclick="window.location.href='https://validacaodocumentos.curitiba.pr.gov.br/saudeJaCwb-web/pages/validaDocs/index.xhtml'">Voltar</button>
+                <!-- Documento -->
+                <div class="col">
+                    <h2>Documento</h2>
+                    <div class="box-info">
+                        <p><b>Atestado Médico</b></p>
+                        <p><b>Gerado em: </b>28/11/2026 14:09</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detalhes -->
+            <div class="detalhes">
+                <h2>Detalhes</h2>
+                <div class="table-responsive">
+                    <table class="table">
+                        <tbody>
+                            <tr>
+                                <td>Qtde. dias do atestado: 2</td>
+                            </tr>
+                            <tr>
+                                <td>Profissional: LUIZ GUILHERME GONCALVES DE ALMEIDA TORRES - CRM 53401/PR</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Botão Voltar -->
+            <div class="btn-container">
+                <a href="https://validacaodocumentos.curitiba.pr.gov.br/saudeJaCwb-web/pages/validaDocs/index.xhtml" class="btn-voltar">Voltar</a>
             </div>
         </div>
     </main>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer>
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-links">
-                    <h3 class="footer-title">Acesso rápido</h3>
-                    <ul class="links-list">
-                        <li><a href="https://curitiba.pr.gov.br" target="_blank" rel="noopener noreferrer">curitiba.pr.gov.br</a></li>
-                        <li><a href="https://imunizaja.curitiba.pr.gov.br" target="_blank" rel="noopener noreferrer">imunizaja.curitiba.pr.gov.br</a></li>
-                        <li><a href="https://coronavirus.curitiba.pr.gov.br" target="_blank" rel="noopener noreferrer">coronavirus.curitiba.pr.gov.br</a></li>
-                    </ul>
+            <div class="footer-row">
+                <div class="links">
+                    <h3>Acesso rápido</h3>
+                    <a href="https://curitiba.pr.gov.br" target="_blank" rel="noopener noreferrer">curitiba.pr.gov.br</a><br>
+                    <a href="https://imunizaja.curitiba.pr.gov.br" target="_blank" rel="noopener noreferrer">imunizaja.curitiba.pr.gov.br</a><br>
+                    <a href="https://coronavirus.curitiba.pr.gov.br" target="_blank" rel="noopener noreferrer">coronavirus.curitiba.pr.gov.br</a>
                 </div>
-                <div class="footer-logo">
-                    <img src="pmc-logo.svg" alt="Prefeitura Municipal de Curitiba" class="logo-img">
-                    <span class="logo-text">CURITIBA</span>
+                <div class="logomarca">
+                    <div class="logos">
+                        <img src="pmc-logo.svg" alt="Prefeitura Municipal de Curitiba">
+                    </div>
                 </div>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p class="developer-info">Desenvolvido por ICI - Instituto das Cidades Inteligentes</p>
+        <div class="desenvolvimento">
+            <p>
+                Desenvolvido por ICI -
+                <a href="https://www.ici.curitiba.org.br/" target="_blank" rel="noopener noreferrer">Instituto das Cidades Inteligentes</a>
+            </p>
         </div>
     </footer>
 </body>

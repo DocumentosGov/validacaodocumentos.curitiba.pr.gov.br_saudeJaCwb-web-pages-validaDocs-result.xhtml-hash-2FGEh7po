@@ -1,8 +1,6 @@
-
 /* =========================================
-   RESET AND BASE STYLES
+   RESET E BASE
 ========================================= */
-
 * {
     margin: 0;
     padding: 0;
@@ -10,387 +8,298 @@
 }
 
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont,
-        'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
-    background-color: #f5f5f5;
-    color: #333;
-    line-height: 1.6;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #444;
+    font-size: 16px;
+    line-height: 1.5;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-    width: 100%;
-}
-
-
 /* =========================================
    HEADER
 ========================================= */
-
 .header {
-    background: linear-gradient(135deg, #00b4b4 0%, #00a0a0 100%);
-    color: white;
-    padding: 60px 0;
+    background: linear-gradient(rgb(0, 115, 140), rgb(34, 184, 197));
+    color: #fff;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(0, 180, 180, 0.2);
+    padding: 28px 12px 32px;
 }
 
-.header-title {
-    font-size: 2.5rem;
-    font-weight: 700;
-    margin-bottom: 12px;
-    letter-spacing: -0.5px;
+.header-inner {
+    max-width: 1140px;
+    margin: 0 auto;
 }
 
-.header-subtitle {
-    font-size: 1.125rem;
+.header h1 {
+    font-size: 38px;
+    font-weight: 500;
+    margin: 0 0 6px 0;
+    letter-spacing: -0.3px;
+}
+
+.header p {
+    font-size: 16px;
     font-weight: 400;
     opacity: 0.95;
+    margin: 0;
 }
 
-
 /* =========================================
-   MAIN CONTENT
+   MAIN
 ========================================= */
-
-.main-content {
+.main {
     flex: 1;
-    padding: 60px 0;
+    padding: 40px 0 50px;
 }
 
-
-/* =========================================
-   INFO GRID
-========================================= */
-
-.info-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-    margin-bottom: 40px;
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
 }
 
-
-/* =========================================
-   SECTION TITLE
-========================================= */
-
-.section-title {
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: #00a0a0;
-    margin-bottom: 25px;
-}
-
-
-/* =========================================
-   CARD STYLES
-========================================= */
-
-.card {
-    background: white;
-    border-radius: 8px;
-    padding: 0;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-}
-
-.card-content {
-    background: #f8fcfd;
-    border: 2px solid #b8e5e5;
-    border-radius: 6px;
-    padding: 30px;
-}
-
-
-/* =========================================
-   USER INFORMATION
-   CORREÇÃO: LABEL E VALUE NA MESMA LINHA
-========================================= */
-
-.info-row {
+.row {
     display: flex;
-    flex-direction: row;
-    align-items: baseline;
     flex-wrap: wrap;
-    gap: 5px;
+    margin: 0 -12px 30px;
+}
+
+.col {
+    flex: 1 1 0;
+    min-width: 280px;
+    padding: 0 12px;
+}
+
+/* =========================================
+   TÍTULOS DAS SEÇÕES
+========================================= */
+h2 {
+    color: #00738c;
+    font-size: 24px;
+    font-weight: 500;
+    margin: 0 0 8px 0;
+}
+
+/* =========================================
+   BOX-INFO (cards Usuário / Documento)
+========================================= */
+.box-info {
+    background-color: #edf7f8;
+    border: 1px solid #22b8c5;
+    border-radius: 3px;
+    padding: 20px;
     margin-bottom: 20px;
 }
 
-.info-row:last-child {
+.box-info p {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    color: #444;
+}
+
+.box-info p:last-child {
     margin-bottom: 0;
 }
 
-.label {
-    font-size: 0.9rem;
-    color: #666;
+.box-info b {
     font-weight: 600;
-    margin-bottom: 0;
-    white-space: nowrap;
+    color: #333;
 }
-
-.value {
-    font-size: 1rem;
-    color: #1a1a1a;
-    font-weight: 400;
-    overflow-wrap: anywhere;
-}
-
 
 /* =========================================
-   DOCUMENT INFORMATION
+   DETALHES
 ========================================= */
-
-.document-type {
-    margin-bottom: 24px;
-    padding-bottom: 20px;
-    border-bottom: 1px solid #d0e8e8;
+.detalhes {
+    margin-bottom: 30px;
 }
 
-.doc-name {
-    font-size: 1.125rem;
-    font-weight: 600;
-    color: #1a1a1a;
+.detalhes h2 {
+    margin-bottom: 12px;
 }
 
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #dee2e6;
+}
+
+.table td {
+    padding: 12px 16px;
+    border: 1px solid #dee2e6;
+    font-size: 15px;
+    color: #444;
+}
+
+/* estilo listrado semelhante ao original */
+.table tbody tr:nth-child(odd) {
+    background-color: #f2f2f2;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #fff;
+}
 
 /* =========================================
-   DETAILS SECTION
+   BOTÃO VOLTAR
 ========================================= */
-
-.details-section {
-    margin-bottom: 40px;
+.btn-container {
+    margin-top: 10px;
 }
 
-.details-card {
-    background: #f8fcfd;
-    border: 2px solid #b8e5e5;
-    border-radius: 6px;
-    padding: 30px;
-}
-
-.detail-item {
-    background: #e8f4f4;
-    padding: 18px 24px;
-    border-radius: 6px;
-    margin-bottom: 16px;
-    transition: background 0.2s ease;
-}
-
-.detail-item:hover {
-    background: #d8eeee;
-}
-
-.detail-item:last-child {
-    margin-bottom: 0;
-}
-
-.detail-label {
-    font-size: 0.95rem;
-    color: #555;
-    font-weight: 600;
-    display: block;
-    margin-bottom: 6px;
-}
-
-.detail-value {
-    font-size: 1rem;
-    color: #1a1a1a;
-    font-weight: 400;
-    display: block;
-}
-
-
-/* =========================================
-   BUTTON
-========================================= */
-
-.button-container {
-    margin-top: 40px;
-}
-
-.btn-back {
-    background: linear-gradient(135deg, #4dd4d4 0%, #3bc4c4 100%);
-    color: white;
-    font-size: 1rem;
-    font-weight: 600;
-    padding: 14px 40px;
-    border: none;
-    border-radius: 6px;
+.btn-voltar {
+    display: inline-block;
+    background-color: #2eb8c5;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 8px 22px;
+    border: 1px solid #fff;
+    border-radius: 4px;
+    text-decoration: none;
     cursor: pointer;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 12px rgba(77, 212, 212, 0.3);
+    transition: background-color 0.2s ease;
+    min-width: 80px;
+    text-align: center;
 }
 
-.btn-back:hover {
-    background: linear-gradient(135deg, #3bc4c4 0%, #2bb4b4 100%);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(77, 212, 212, 0.4);
+.btn-voltar:hover {
+    background-color: #269eaa;
 }
-
-.btn-back:active {
-    transform: translateY(0);
-    box-shadow: 0 2px 8px rgba(77, 212, 212, 0.3);
-}
-
 
 /* =========================================
    FOOTER
 ========================================= */
-
-.footer {
-    background: linear-gradient(135deg, #00b4b4 0%, #00a0a0 100%);
-    color: white;
-    padding: 50px 0 0;
+footer {
+    background: linear-gradient(rgb(0, 115, 140), rgb(34, 184, 197));
+    color: #fff;
     margin-top: auto;
 }
 
-.footer-content {
+footer .container {
+    padding-top: 30px;
+    padding-bottom: 25px;
+}
+
+.footer-row {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: flex-start;
-    padding-bottom: 40px;
+    gap: 30px;
 }
 
-.footer-title {
-    font-size: 1.25rem;
-    font-weight: 600;
-    margin-bottom: 20px;
+.links h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0 0 14px 0;
+    color: #fff;
 }
 
-.links-list {
-    list-style: none;
-}
-
-.links-list li {
-    margin-bottom: 12px;
-}
-
-.links-list a {
-    color: white;
+.links a {
+    color: #fff;
     text-decoration: none;
-    font-size: 0.95rem;
-    transition: all 0.2s ease;
-    display: inline-block;
-    opacity: 0.9;
+    font-size: 15px;
+    line-height: 1.9;
+    opacity: 0.95;
 }
 
-.links-list a:hover {
+.links a:hover {
+    text-decoration: underline;
     opacity: 1;
-    transform: translateX(4px);
+}
+
+.logomarca {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.logos img {
+    height: 70px;
+    width: auto;
+    display: block;
+}
+
+/* Barra inferior "Desenvolvido por ICI" */
+.desenvolvimento {
+    background: rgba(0, 0, 0, 0.12);
+    text-align: center;
+    padding: 12px 15px;
+}
+
+.desenvolvimento p {
+    margin: 0;
+    font-size: 13px;
+    color: #fff;
+}
+
+.desenvolvimento a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.desenvolvimento a:hover {
     text-decoration: underline;
 }
 
-.footer-logo {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-}
-
-.logo-img {
-    width: 80px;
-    height: auto;
-}
-
-.logo-text {
-    font-size: 0.9rem;
-    font-weight: 600;
-    letter-spacing: 1px;
-}
-
-.footer-bottom {
-    background: rgba(0, 0, 0, 0.15);
-    padding: 20px 0;
-    text-align: center;
-}
-
-.developer-info {
-    font-size: 0.875rem;
-    opacity: 0.9;
-}
-
-
 /* =========================================
-   RESPONSIVE DESIGN - TABLETS
+   RESPONSIVO
 ========================================= */
-
 @media (max-width: 768px) {
-
-    .header-title {
-        font-size: 1.75rem;
+    .header h1 {
+        font-size: 28px;
     }
 
-    .header-subtitle {
-        font-size: 1rem;
+    .header {
+        padding: 22px 12px 26px;
     }
 
-    .info-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .section-title {
-        font-size: 1.25rem;
-    }
-
-    .card-content,
-    .details-card {
-        padding: 20px;
-    }
-
-    .footer-content {
+    .row {
         flex-direction: column;
-        gap: 40px;
+        margin-bottom: 10px;
+    }
+
+    .col {
+        min-width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .footer-row {
+        flex-direction: column;
         align-items: center;
         text-align: center;
     }
 
-    .footer-logo {
+    .logomarca {
+        justify-content: center;
         order: -1;
     }
 
-    .main-content {
-        padding: 40px 0;
+    .links {
+        text-align: center;
     }
 }
 
-
-/* =========================================
-   RESPONSIVE DESIGN - MOBILE
-========================================= */
-
 @media (max-width: 480px) {
-
-    .header {
-        padding: 40px 0;
+    .header h1 {
+        font-size: 24px;
     }
 
-    .header-title {
-        font-size: 1.5rem;
+    .box-info {
+        padding: 16px;
     }
 
-    .btn-back {
+    .btn-voltar {
         width: 100%;
-        padding: 16px;
+        padding: 12px;
     }
-
-    .detail-item {
-        padding: 14px 18px;
-    }
-
-    .card-content,
-    .details-card {
-        padding: 16px;
-    }
-
 }
