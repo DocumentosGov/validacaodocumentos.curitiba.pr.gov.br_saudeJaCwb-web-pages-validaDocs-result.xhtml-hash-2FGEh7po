@@ -123,6 +123,7 @@ h2 {
 .table-responsive {
     width: 100%;
     overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
 }
 
 .table {
@@ -130,6 +131,7 @@ h2 {
     border-collapse: collapse;
     background: #fff;
     border: 1px solid #dee2e6;
+    white-space: nowrap;
 }
 
 .table td {
@@ -137,6 +139,7 @@ h2 {
     border: 1px solid #dee2e6;
     font-size: 15px;
     color: #444;
+    white-space: nowrap;
 }
 
 /* estilo listrado semelhante ao original */
